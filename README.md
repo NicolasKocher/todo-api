@@ -4,7 +4,7 @@ Eine moderne, vollständige Todo-Anwendung mit **Neobrutalist Design**, gebaut m
 
 ![Neobrutalist Design](https://img.shields.io/badge/Design-Neobrutalist-yellow?style=for-the-badge)
 ![Angular](https://img.shields.io/badge/Angular-19-red?style=for-the-badge&logo=angular)
-![FastAPI](https://img.shields.io/badge/FastAPI-0.124-green?style=for-the-badge&logo=fastapi)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.170-green?style=for-the-badge&logo=fastapi)
 ![Python](https://img.shields.io/badge/Python-3.12+-blue?style=for-the-badge&logo=python)
 
 ---
@@ -26,12 +26,12 @@ Eine moderne, vollständige Todo-Anwendung mit **Neobrutalist Design**, gebaut m
 
 | Technologie     | Version | Beschreibung                  |
 | --------------- | ------- | ----------------------------- |
-| **FastAPI**     | 0.124   | Modernes Python Web-Framework |
+| **FastAPI**     | 0.170   | Modernes Python Web-Framework |
 | **SQLite**      | -       | Leichtgewichtige Datenbank    |
-| **Uvicorn**     | 0.38    | ASGI Server                   |
-| **Python-Jose** | 3.5     | JWT Token Handling            |
-| **Bcrypt**      | 5.0     | Passwort-Hashing              |
-| **Pydantic**    | 2.12    | Datenvalidierung              |
+| **Uvicorn**     | 0.58    | ASGI Server                   |
+| **PyJWT**       | 2.15    | JWT Token Handling            |
+| **Bcrypt**      | 5.1     | Passwort-Hashing              |
+| **Pydantic**    | 2.14    | Datenvalidierung              |
 
 ### Frontend
 
@@ -85,7 +85,7 @@ todo-api/
 ### Voraussetzungen
 
 - **Python** 3.12 oder höher
-- **Node.js** 18 oder höher
+- **Node.js** 18.19+ (empfohlen: 22 LTS, siehe `frontend/todo-frontend/.nvmrc`)
 - **npm** 9 oder höher
 
 ### 1. Repository klonen

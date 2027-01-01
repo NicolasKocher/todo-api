@@ -4,11 +4,11 @@ FastAPI Backend für die Todo-App mit JWT-Authentifizierung.
 
 ## Tech Stack
 
-- **FastAPI** 0.124
+- **FastAPI** 0.170
 - **SQLite** als Datenbank
 - **Uvicorn** ASGI Server
 - **Pydantic** für Validierung
-- **Python-Jose** für JWT
+- **PyJWT** für JWT
 - **Bcrypt** für Passwort-Hashing
 
 ## Installation
